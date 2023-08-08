@@ -1,3 +1,3 @@
 To do:
-- Target offload interface
-- VQE
+- [ ] Target offload interface
+- [ ] VQE
